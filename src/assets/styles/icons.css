@@ -1,0 +1,50 @@
+.icon-menu {
+  width: 20px;
+  height: 20px;
+  -webkit-mask-image: url('../icons/Icon.svg');
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: -28px -477px;
+  background-color: #7a8188;
+}
+
+.icon-logo {
+  background-image: url('https://amisplatform.misacdn.net/apps/recruit/logo-recruitment-new.d56a0096f9a2229b.svg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 28px;
+  height: 28px;
+}
+
+.icon-share {
+  width: 16px;
+  height: 16px;
+  -webkit-mask-image: url('../icons/Icon.svg');
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: -2px -42px;
+  background-color: #34b057;
+}
+.icon-performance {
+  width: 16px;
+  height: 16px;
+  -webkit-mask-image: url('../icons/Icon.svg');
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: -42px -22px;
+  background-color: #7a8188;
+}
+.icon-copy {
+  width: 16px;
+  height: 16px;
+  -webkit-mask-image: url('../icons/Icon.svg');
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: -81px -2px;
+  background-color: white;
+}
+.icon-delete {
+  width: 16px;
+  height: 16px;
+  -webkit-mask-image: url('../icons/Icon.svg');
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: -122px -22px;
+  background-color: red;
+}
